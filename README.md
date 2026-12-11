@@ -84,23 +84,25 @@ Everything profiled for Sysco is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/sysco/](https://apis.io/graphqls/sysco/sysco-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Sysco Agentic Access](https://apis.io/agentic-access/sysco/sysco-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/sysco/sysco-account/)
+- [Delivery](https://apis.io/schemas/sysco/sysco-delivery/)
+- [DeliveryList](https://apis.io/schemas/sysco/sysco-delivery-list/)
+- [Order](https://apis.io/schemas/sysco/sysco-order/)
+- [OrderList](https://apis.io/schemas/sysco/sysco-order-list/)
+- [OrderRequest](https://apis.io/schemas/sysco/sysco-order-request/)
+- [PricingList](https://apis.io/schemas/sysco/sysco-pricing-list/)
 - [Product](https://apis.io/schemas/sysco/sysco-product/)
+- [ProductList](https://apis.io/schemas/sysco/sysco-product-list/)
 
 #### JSON Structure (1)
 
@@ -137,6 +139,16 @@ Postman and Open Collection request collections.
 - [Sysco Food Distribution Accounts Orders API](https://apis.io/collections/sysco/open-sysco-orders-api/)
 - [Sysco Food Distribution Accounts Pricing API](https://apis.io/collections/sysco/open-sysco-pricing-api/)
 - [Sysco Food Distribution Accounts Products API](https://apis.io/collections/sysco/open-sysco-products-api/)
+
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sysco Accounts Api Phrasing Overlay](https://apis.io/overlays/sysco/sysco-accounts-api-phrasing-overlay/)
+- [Sysco Deliveries Api Phrasing Overlay](https://apis.io/overlays/sysco/sysco-deliveries-api-phrasing-overlay/)
+- [Sysco Orders Api Phrasing Overlay](https://apis.io/overlays/sysco/sysco-orders-api-phrasing-overlay/)
+- [Sysco Pricing Api Phrasing Overlay](https://apis.io/overlays/sysco/sysco-pricing-api-phrasing-overlay/)
+- [Sysco Products Api Phrasing Overlay](https://apis.io/overlays/sysco/sysco-products-api-phrasing-overlay/)
 
 #### Governance rules (2)
 
@@ -176,22 +188,26 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.sysco.com)
+- [Documentation](https://docs.apollographql.com/)
+- [Getting started](https://www.apollographql.com/docs/graphos/platform/quickstart)
 - [Blog](https://www.sysco.com/blog)
+- [Terms of service](https://www.sysco.com/Terms.html)
+- [Privacy policy](https://www.sysco.com/Privacy-Policy.html)
 
 ## API Evangelist rating
 
-**Kin Score 33.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 51.8 |
-| Contract quality | 52.3 |
+| Contract quality | 59.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,6 +230,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
