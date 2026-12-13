@@ -190,6 +190,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.sysco.com)
 - [Documentation](https://docs.apollographql.com/)
 - [Getting started](https://www.apollographql.com/docs/graphos/platform/quickstart)
+- [Sign up](https://studio.apollographql.com/signup?referrer=docs-content)
 - [Blog](https://www.sysco.com/blog)
 - [Terms of service](https://www.sysco.com/Terms.html)
 - [Privacy policy](https://www.sysco.com/Privacy-Policy.html)
